@@ -189,7 +189,7 @@ conversational-ai-agent/
 
 ## 📞 联系我们
 
-- 邮箱：chicogong@tencent.com
+- 主页：[chico.aimake.cc](https://chico.aimake.cc)
 - TRTC-AI文档：[产品文档](https://cloud.tencent.com/document/product/647/110584)
 - 问题反馈：[GitHub Issues](https://github.com/yourusername/trtc-ai-build-quickly/issues)
 - 提交工单：[提交工单](https://cloud.tencent.com/online-service?from=doc_647)
